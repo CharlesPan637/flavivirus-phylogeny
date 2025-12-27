@@ -1,0 +1,33 @@
+======================================================================
+MULTIPLE SEQUENCE ALIGNMENT STATISTICS
+======================================================================
+
+BASIC STATISTICS
+----------------------------------------------------------------------
+Number of sequences: 5
+Alignment length: 3392 positions
+
+SEQUENCE LENGTHS (before alignment)
+----------------------------------------------------------------------
+P0C6X7         :  3391 residues
+P17763         :  3392 residues
+P29991         :  3391 residues
+P27909         :  3392 residues
+P09866         :  3387 residues
+
+CONSERVATION STATISTICS
+----------------------------------------------------------------------
+Average conservation: 49.34%
+Maximum conservation: 100.00%
+Minimum conservation: 20.00%
+
+Highly conserved positions (>90%): 4
+  Positions: 1, 706, 1076, 3392
+
+GAP STATISTICS
+----------------------------------------------------------------------
+P0C6X7         :     1 gaps (  0.0%)
+P17763         :     0 gaps (  0.0%)
+P29991         :     1 gaps (  0.0%)
+P27909         :     0 gaps (  0.0%)
+P09866         :     5 gaps (  0.1%)
